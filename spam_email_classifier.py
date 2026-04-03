@@ -1,10 +1,10 @@
 import pandas as pd
 import tensorflow as tf
 from sklearn.model_selection import train_test_split
-from tensorflow.keras.preprocessing.text import Tokenizer
-from tensorflow.keras.preprocessing.sequence import pad_sequences
+from tensorflow.keras.preprocessing.text import Tokenizer   # type: ignore
+from tensorflow.keras.preprocessing.sequence import pad_sequences  # type: ignore
 
-data = pd.read_csv("spam_ham_dataset.csv")
+data = pd.read_csv("Spam Email Classifier/spam_ham_dataset.csv")
 
 texts = data['text'].astype(str).values
 labels = data['label_num'].values
